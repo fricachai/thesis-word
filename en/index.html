@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Thesis Template Apply — Format a Thesis in Word Without Rebuilding the Template</title>
+<meta name="description" content="An AI agent skill that merges your thesis .docx into your university's Word template: rebuilds the TOC, table and figure lists, numbers captions per chapter, applies APA 7 layout, then verifies the result.">
+<link rel="canonical" href="https://fricachai.github.io/thesis-word/en/">
+<link rel="alternate" hreflang="zh-Hant-TW" href="https://fricachai.github.io/thesis-word/">
+<link rel="alternate" hreflang="en" href="https://fricachai.github.io/thesis-word/en/">
+<link rel="alternate" hreflang="x-default" href="https://fricachai.github.io/thesis-word/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Thesis Template Apply — Word thesis formatting for AI agents">
+<meta property="og:description" content="Merge a thesis into your university Word template, rebuild the TOC and table/figure lists, number captions per chapter, apply APA 7 layout, and verify the output.">
+<meta property="og:url" content="https://fricachai.github.io/thesis-word/en/">
+<meta property="og:image" content="https://geeduzbsatvodnlijqfs.supabase.co/storage/v1/object/public/product-media/32706735-0970-438c-8921-a64570de1f1e/1795360028685.png">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root{color-scheme:dark;--bg:#0c1620;--panel:#142435;--text:#f6f7f2;--muted:#bac9d6;--line:#35475a;--warm:#ffcc7f}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.75 "Segoe UI",system-ui,sans-serif}
+.wrap{width:min(820px,calc(100% - 44px));margin-inline:auto}
+a{color:var(--warm);text-underline-offset:.25em}
+header{padding:22px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.brand{font-weight:700}
+nav a{color:var(--muted);text-decoration:none;margin-left:18px;font-size:.95rem}
+main{padding:44px 0 10px}
+h1{font-size:clamp(1.9rem,4.4vw,2.9rem);line-height:1.25;letter-spacing:-.03em;margin:0 0 18px}
+h2{font-size:clamp(1.3rem,2.6vw,1.7rem);margin:44px 0 12px}
+p{margin:0 0 14px;color:var(--muted)}
+.lead{font-size:1.1rem;color:var(--text)}
+ul,ol{color:var(--muted);padding-left:1.3em;margin:0 0 16px}
+li{margin:6px 0}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:20px 22px;margin:22px 0}
+.card h3{margin:0 0 8px;font-size:1.05rem}
+.cta{display:inline-block;background:var(--warm);color:#181917;font-weight:700;text-decoration:none;padding:.7em 1.2em;border-radius:8px}
+.note{font-size:.92rem}
+details{border-bottom:1px solid var(--line);padding:12px 0}
+summary{cursor:pointer;font-weight:600;color:var(--text)}
+details p{margin:10px 0 0}
+footer{border-top:1px solid var(--line);margin-top:46px;padding:24px 0 40px;color:var(--muted);font-size:.92rem;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"Product","@id":"https://fricachai.github.io/thesis-word/en/#product",
+"name":"Thesis Template Apply — AI Word Formatting Skill",
+"description":"An AI agent skill that merges a thesis .docx into a university Word template, rebuilds TOC, table and figure lists, numbers captions per chapter, applies APA 7 reference layout, and verifies the result.",
+"url":"https://www.agensi.io/skills/thesis-template-apply-template-edition-v2",
+"image":"https://geeduzbsatvodnlijqfs.supabase.co/storage/v1/object/public/product-media/32706735-0970-438c-8921-a64570de1f1e/1795360028685.png",
+"brand":{"@type":"Brand","name":"Agensi"},
+"offers":{"@type":"Offer","price":"12","priceCurrency":"USD","availability":"https://schema.org/InStock","url":"https://www.agensi.io/skills/thesis-template-apply-template-edition-v2"},
+"author":{"@type":"Person","name":"Frica Chai"}},
+{"@type":"HowTo","name":"How to format a thesis into a university Word template",
+"step":[
+{"@type":"HowToStep","name":"Point to the thesis","text":"Give the agent the full local path to the thesis .docx."},
+{"@type":"HowToStep","name":"Point to the template","text":"Give the full local path to the university Word template. The template needs nine tokens; the demo template already has them."},
+{"@type":"HowToStep","name":"Run and verify","text":"The skill merges the body, rebuilds the three catalogs and chapter-based caption numbering, applies APA 7 layout, then reports PASS or the exact failures."}]},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"How is this different from asking an AI to format my document?","acceptedAnswer":{"@type":"Answer","text":"Word's table of contents, table of figures and caption numbers are fields, not text. A pasted result looks right until someone presses Update field. This skill writes the fields themselves and verifies the counts after the final save."}},
+{"@type":"Question","name":"What are the system requirements?","acceptedAnswer":{"@type":"Answer","text":"Windows 10/11 with desktop Microsoft Word, plus Python 3.10 or later with python-docx, lxml and pywin32. macOS and Linux are not supported for automatic field updates."}},
+{"@type":"Question","name":"Will it work with my school's template?","acceptedAnswer":{"@type":"Answer","text":"The template needs nine placeholder tokens. The included demo template already has them; another template takes a one-time replacement of nine sample strings, about five minutes."}},
+{"@type":"Question","name":"Does it support Chinese-language theses?","acceptedAnswer":{"@type":"Answer","text":"Yes. It keeps 致謝, 摘要 and ABSTRACT, rebuilds 目錄／表目錄／圖目錄, applies 標楷體 plus Times New Roman at 12 pt with 1.5 spacing and a two-character first-line indent, and numbers captions as 圖 3-1 and 表 4-2."}},
+{"@type":"Question","name":"Will my charts and SmartArt be preserved?","acceptedAnswer":{"@type":"Answer","text":"Standard text, images and basic tables are supported. SmartArt, OLE objects and linked Excel charts cannot be migrated because of how Word stores them in XML."}},
+{"@type":"Question","name":"Does it write the thesis for me?","acceptedAnswer":{"@type":"Answer","text":"No. It formats what is already in the document and does not write missing chapters, rewrite the abstract, or judge whether the content is correct."}}]}
+]}
+</script>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <span class="brand">Frica Chai</span>
+  <nav aria-label="Site">
+    <a href="../">中文</a>
+    <a href="https://www.agensi.io/skills/thesis-template-apply-template-edition-v2">Agensi</a>
+  </nav>
+</header>
+<main>
+<h1>Thesis Template Apply — format a thesis in Word without rebuilding the template</h1>
+
+<p class="lead">This is an AI agent skill for Word thesis formatting. Give it a finished thesis <code>.docx</code> and your university's Word template, and it merges the two: the template's cover, header, footer, watermark, margins and styles stay exactly as that file defines them, while the thesis body is merged in and the table of contents, table list, figure list, chapter-based caption numbers and APA 7 reference layout are rebuilt and verified.</p>
+
+<h2 style="font-size:1.35rem;margin-top:38px">Why thesis formatting breaks</h2>
+<ul>
+  <li><strong>The contents page was typed by hand.</strong> Rename one heading and every page number is wrong.</li>
+  <li><strong>Figure numbers are plain text.</strong> Insert one figure and every later number and cross-reference shifts.</li>
+  <li><strong>The template is a separate file.</strong> Pasting content in loses styles, headers, footers and the watermark.</li>
+  <li><strong>The lists of tables and figures are empty</strong>, because the captions are not Word label fields.</li>
+  <li><strong>References are inconsistent.</strong> Hanging indents, italic journal names and English sorting are redone by hand every time.</li>
+</ul>
+
+<h2 style="font-size:1.35rem;margin-top:38px">What it does</h2>
+<ul>
+  <li><strong>Template merge</strong> — keeps the template's cover, watermark, headers, footers and VML text boxes; merges only the thesis body.</li>
+  <li><strong>Three catalogs</strong> — rebuilds the table of contents, list of tables and list of figures as real Word fields, including 致謝／摘要／ABSTRACT.</li>
+  <li><strong>Chapter-based numbering</strong> — turns plain captions into SEQ fields: 圖 3-1, 表 4-2, restarting in each chapter.</li>
+  <li><strong>APA 7 layout</strong> — 0.5-inch hanging indent, 1.5 spacing, italic journal and volume, English entries sorted. Entries are not rewritten.</li>
+  <li><strong>Verification</strong> — a read-only check that reports PASS or the exact failures after the final save.</li>
+</ul>
+
+<h2 style="font-size:1.35rem;margin-top:38px">How it works</h2>
+<ol>
+  <li>Give the agent the full local path to the thesis <code>.docx</code>.</li>
+  <li>Give the full local path to the template <code>.docx</code> — the demo template, or another template after the one-time token step.</li>
+  <li>The skill merges, rebuilds, formats, lets Word update the fields, and exports a PDF.</li>
+</ol>
+
+<h2 style="font-size:1.35rem;margin-top:38px">Requirements and limits</h2>
+<ul>
+  <li>Windows 10/11 with desktop Microsoft Word, Python 3.10+ with <code>python-docx</code>, <code>lxml</code> and <code>pywin32</code>.</li>
+  <li>The template needs nine tokens (<code>{{TITLE}}</code> to <code>{{BODY}}</code>). Without them the body and catalogs are still rebuilt, but the cover is not filled.</li>
+  <li>No macOS or Linux field automation. SmartArt, OLE objects and linked Excel charts cannot be migrated.</li>
+  <li>It formats existing content only. Full end-to-end testing has been done on the demo template, so run a copy of your own template first.</li>
+</ul>
+
+<h2 style="font-size:1.35rem;margin-top:38px">See the output first</h2>
+<p>The demo pack is synthetic: a tokenized template, a five-chapter thesis and the expected PDF. No real student data, no real university template.</p>
+<p><a href="https://github.com/fricachai/thesis-template-apply-demo-pack/releases/tag/v1.0.0">Download the demo files on GitHub (no login)</a></p>
+
+<div class="card">
+  <h3>Get the skill</h3>
+  <p>Six Python scripts, the SKILL.md integration files and a template-mapping guide. US$12 one-time, with a money-back guarantee.</p>
+  <a class="cta" href="https://www.agensi.io/skills/thesis-template-apply-template-edition-v2">Thesis Template Apply on Agensi</a>
+  <p class="note">Connect your agent to the same Agensi account and ask it to use the skill.</p>
+</div>
+
+<h2 style="font-size:1.35rem;margin-top:38px">FAQ</h2>
+<details><summary>How is this different from asking an AI to format my document?</summary><p>Word's contents, table of figures and caption numbers are fields, not text. A pasted result looks right until someone presses Update field. This skill writes the fields themselves and verifies the counts after the final save.</p></details>
+<details><summary>What are the system requirements?</summary><p>Windows 10/11, desktop Microsoft Word, and Python 3.10+ with python-docx, lxml and pywin32. macOS and Linux are not supported for field updates.</p></details>
+<details><summary>Will it work with my school's template?</summary><p>The template needs nine tokens. The demo template already has them; another template takes a one-time replacement of nine strings, about five minutes.</p></details>
+<details><summary>Does it support Chinese-language theses?</summary><p>Yes. It keeps 致謝, 摘要 and ABSTRACT, rebuilds 目錄／表目錄／圖目錄, applies 標楷體 plus Times New Roman at 12 pt, and numbers captions as 圖 3-1 and 表 4-2.</p></details>
+<details><summary>Will my charts and SmartArt be preserved?</summary><p>Standard text, images and basic tables are supported. SmartArt, OLE objects and linked Excel charts cannot be migrated.</p></details>
+<details><summary>Does it write the thesis for me?</summary><p>No. It formats what is already there and does not write chapters or rewrite the abstract.</p></details>
+
+<p style="margin-top:26px"><a href="https://www.agensi.io/creators/frica-chai">Creator page on Agensi</a> · <a href="https://www.youtube.com/watch?v=OcgyAPZ1i8A">Demo video (Chinese)</a></p>
+</main>
+<footer>
+  <span>Frica Chai — university educator and researcher</span>
+  <span>Last updated: 2026-12-08</span>
+</footer>
+</div>
+</body>
+</html>

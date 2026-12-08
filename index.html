@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>論文套版：把碩士論文套進學校 Word 範本（目錄、圖表編號自動重建）</title>
+<meta name="description" content="論文套版完整說明：把論文 .docx 套進學校 Word 範本，保留封面與樣式，重建總目錄、表目錄、圖目錄與章節式圖表編號（圖 3-1、表 4-2），套用 APA 7 參考文獻版面並驗證結果。">
+<link rel="canonical" href="https://fricachai.github.io/thesis-word/">
+<link rel="alternate" hreflang="zh-Hant-TW" href="https://fricachai.github.io/thesis-word/">
+<link rel="alternate" hreflang="en" href="https://fricachai.github.io/thesis-word/en/">
+<link rel="alternate" hreflang="x-default" href="https://fricachai.github.io/thesis-word/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:title" content="論文套版：把碩士論文套進學校 Word 範本">
+<meta property="og:description" content="保留學校範本的封面與樣式，只併入正文，重建總目錄、表目錄、圖目錄與章節式圖表編號，套用 APA 7 版面並驗證結果。">
+<meta property="og:url" content="https://fricachai.github.io/thesis-word/">
+<meta property="og:image" content="https://geeduzbsatvodnlijqfs.supabase.co/storage/v1/object/public/product-media/32706735-0970-438c-8921-a64570de1f1e/1795360028685.png">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root{color-scheme:dark;--bg:#0c1620;--panel:#142435;--text:#f6f7f2;--muted:#bac9d6;--line:#35475a;--warm:#ffcc7f}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.75 "Segoe UI","Microsoft JhengHei",system-ui,sans-serif}
+.wrap{width:min(880px,calc(100% - 44px));margin-inline:auto}
+a{color:var(--warm);text-underline-offset:.25em}
+header{padding:22px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.brand{font-weight:700;letter-spacing:-.01em}
+nav a{color:var(--muted);text-decoration:none;margin-left:18px;font-size:.95rem}
+main{padding:44px 0 10px}
+h1{font-size:clamp(1.9rem,4.4vw,3rem);line-height:1.25;letter-spacing:-.03em;margin:0 0 18px}
+h2{font-size:clamp(1.35rem,2.6vw,1.8rem);line-height:1.35;margin:46px 0 14px}
+h3{font-size:1.08rem;margin:26px 0 8px}
+p{margin:0 0 14px;color:var(--muted)}
+.lead{font-size:1.12rem;color:var(--text)}
+ol,ul{color:var(--muted);padding-left:1.3em;margin:0 0 16px}
+li{margin:6px 0}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:20px 22px;margin:20px 0}
+.card h3{margin-top:0}
+.cta{display:inline-block;background:var(--warm);color:#181917;font-weight:700;text-decoration:none;padding:.7em 1.2em;border-radius:8px;margin:6px 0 4px}
+.note{font-size:.92rem;color:var(--muted)}
+table{width:100%;border-collapse:collapse;margin:14px 0 18px;font-size:.96rem}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--text);font-weight:600;width:34%}
+td{color:var(--muted)}
+details{border-bottom:1px solid var(--line);padding:12px 0}
+summary{cursor:pointer;font-weight:600;color:var(--text)}
+details p{margin:10px 0 0}
+footer{border-top:1px solid var(--line);margin-top:46px;padding:24px 0 40px;color:var(--muted);font-size:.92rem;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"Product","@id":"https://fricachai.github.io/thesis-word/#product",
+"name":"Thesis Template Apply — AI Word Formatting Skill",
+"description":"論文套版用 AI agent skill：把論文 .docx 套進學校 Word 範本，保留範本封面與樣式，重建總目錄、表目錄、圖目錄與章節式圖表編號，套用 APA 7 參考文獻版面並驗證輸出。",
+"url":"https://www.agensi.io/skills/thesis-template-apply-template-edition-v2",
+"image":"https://geeduzbsatvodnlijqfs.supabase.co/storage/v1/object/public/product-media/32706735-0970-438c-8921-a64570de1f1e/1795360028685.png",
+"category":"EducationApplication",
+"brand":{"@type":"Brand","name":"Agensi"},
+"offers":{"@type":"Offer","price":"12","priceCurrency":"USD","availability":"https://schema.org/InStock","url":"https://www.agensi.io/skills/thesis-template-apply-template-edition-v2"},
+"author":{"@type":"Person","name":"Frica Chai"}},
+{"@type":"HowTo","name":"如何用論文套版 skill 把論文套進學校 Word 範本",
+"step":[
+{"@type":"HowToStep","name":"指定論文","text":"給 agent 論文 .docx 的完整本機路徑。"},
+{"@type":"HowToStep","name":"指定範本","text":"給 agent 學校 Word 範本的完整本機路徑；範本需要九個 token，示範範本已內附。"},
+{"@type":"HowToStep","name":"執行與驗證","text":"skill 併入正文、重建三種目錄與圖表編號、套用 APA 7 版面，最後由 Word 更新欄位並回報 PASS 或失敗項目。"}]},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"論文套版是什麼？","acceptedAnswer":{"@type":"Answer","text":"論文套版是把已經寫好的論文內容套進學校規定的 Word 範本，讓字型、行距、邊界、封面、頁碼與標號都由範本決定，而不是另外重新排版一份文件。"}},
+{"@type":"Question","name":"可以直接叫 AI 幫我改格式嗎？","acceptedAnswer":{"@type":"Answer","text":"Word 的目錄、表目錄與圖表編號是欄位而不是純文字。貼上的結果在按下更新功能變數前看起來都對，按下去頁碼與編號就會垮。這個 skill 寫入的是欄位本身，並在最後存檔後驗證數量。"}},
+{"@type":"Question","name":"需要什麼環境？","acceptedAnswer":{"@type":"Answer","text":"Windows 10/11、桌面版 Microsoft Word，以及 Python 3.10 以上的 python-docx、lxml、pywin32。macOS 與 Linux 不支援自動更新欄位。"}},
+{"@type":"Question","name":"我的學校範本可以直接用嗎？","acceptedAnswer":{"@type":"Answer","text":"範本需要九個佔位 token。內附示範範本已經有；其他範本第一次要把九個範例字串換成 token，約五分鐘。沒有 token 時正文與目錄仍會重建，但封面不會自動填。"}},
+{"@type":"Question","name":"圖表和 SmartArt 會保留嗎？","acceptedAnswer":{"@type":"Answer","text":"一般文字、圖片與基本表格可以處理，但 SmartArt、OLE 物件與連動 Excel 圖表無法搬移，這是 Word XML 結構的限制。"}},
+{"@type":"Question","name":"會幫我改寫內容嗎？","acceptedAnswer":{"@type":"Answer","text":"不會。skill 只排版既有內容，不補寫章節、不改寫摘要，也不判斷內容正確性。"}}]}
+]}
+</script>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <span class="brand">Frica Chai</span>
+  <nav aria-label="網站導覽">
+    <a href="../">首頁</a>
+    <a href="en/" hreflang="en" lang="en">English</a>
+    <a href="https://www.agensi.io/skills/thesis-template-apply-template-edition-v2">Agensi</a>
+  </nav>
+</header>
+<main>
+<h1>論文套版：把碩士論文套進學校的 Word 範本</h1>
+
+<p class="lead">論文套版是把已經寫好的論文內容，套進學校規定的 Word 範本：字型、行距、邊界、封面、頁碼與標號都由範本決定，不是重新排版一份新文件。這個 skill 保留範本的封面與樣式，只併入正文，然後重建總目錄、表目錄、圖目錄與章節式圖表編號。</p>
+
+<h2>論文套版為什麼會失敗</h2>
+<p>大部分人的論文不是不會寫，而是卡在最後一關：內容都在，格式對不上。常見的狀況是這五種。</p>
+<ul>
+  <li><strong>目錄用手打。</strong>改一個章節標題，後面頁碼全部要重算。</li>
+  <li><strong>圖表編號是純文字。</strong>中間插一張圖，後面幾十個編號與交叉參照全部跑掉。</li>
+  <li><strong>範本是另一個檔案。</strong>把內容貼過去，樣式、頁首頁尾與浮水印全部掉光。</li>
+  <li><strong>表目錄與圖目錄抓不到標號。</strong>因為標號不是 Word 的標籤欄位，目錄自然是空的。</li>
+  <li><strong>參考文獻格式不一致。</strong>懸掛縮排、期刊名斜體、中英文排序，每次都要手動調整。</li>
+</ul>
+
+<h2>這個 skill 實際做的四件事</h2>
+<table>
+  <tr><th>保留範本</th><td>封面、書名頁、頁首頁尾、浮水印、邊界與樣式都沿用範本原檔，只把論文正文併入，不重畫封面。</td></tr>
+  <tr><th>重建三種目錄</th><td>總目錄、表目錄、圖目錄都寫成真正的 Word 欄位，包含致謝、摘要與 ABSTRACT，不是貼上的文字。</td></tr>
+  <tr><th>圖表改成章節編號</th><td>把純文字標題換成 SEQ 欄位，每章重新編號：圖 3-1、表 4-2。內文的交叉參照也會跟著更新。</td></tr>
+  <tr><th>APA 7 與表格</th><td>參考文獻 0.5 吋懸掛縮排、1.5 行距、期刊名與卷號斜體、英文條目排序；表格改成單線並重複標題列。</td></tr>
+</table>
+
+<h2>為什麼不能只叫 AI 直接改</h2>
+<p>Word 的目錄、表目錄與圖表編號不是純文字，是欄位。貼上一段看起來很漂亮的結果，只要按下「更新功能變數」，頁碼與編號就會垮回原樣。這個 skill 寫入的是欄位本身，設定開檔自動更新，並在最後一次存檔之後重新核對目錄條目、表格數與圖表數，回報 <code>PASS</code> 或列出失敗項目。</p>
+
+<h2>使用流程</h2>
+<ol>
+  <li>給 agent 論文 <code>.docx</code> 的完整本機路徑。</li>
+  <li>給 agent 學校範本的完整本機路徑；範本需要九個 token，示範範本已經內附。</li>
+  <li>skill 併入正文、重建目錄與編號、套用 APA 7 版面，最後由 Word 更新欄位並輸出 PDF。</li>
+</ol>
+
+<h2>需要什麼環境</h2>
+<ul>
+  <li>Windows 10/11，桌面版 Microsoft Word。</li>
+  <li>Python 3.10 以上，含 <code>python-docx</code>、<code>lxml</code>、<code>pywin32</code>。</li>
+  <li>沒有 Word 自動化時，檔案仍會產出，但目錄與編號會標成待更新，回報 <code>PARTIAL</code> 而不是假裝成功。</li>
+</ul>
+
+<h2>誠實的限制</h2>
+<ul>
+  <li>範本需要九個佔位 token（<code>{{TITLE}}</code> 到 <code>{{BODY}}</code>）。其他學校範本第一次要換九個字串，約五分鐘。</li>
+  <li>不支援 macOS 與 Linux 的自動欄位更新。</li>
+  <li>不搬移 SmartArt、OLE 物件或連動 Excel 圖表。</li>
+  <li>只排版既有內容，不代寫章節、不改寫摘要。</li>
+  <li>完整端到端測試目前只在內附示範範本上做過；用自己的範本請先跑一份副本。</li>
+</ul>
+
+<h2>先看成果再決定</h2>
+<p>示範包是合成資料，沒有真實學生個資，也沒有真實學校範本：一份帶 token 的範本、一份五章論文、一份預期輸出 PDF。下載後放在同一個資料夾就能跑。</p>
+<p><a href="https://github.com/fricachai/thesis-template-apply-demo-pack/releases/tag/v1.0.0">下載論文套版示範檔（GitHub，免登入）</a></p>
+
+<div class="card">
+  <h3>在 Agensi 看完整說明</h3>
+  <p>完整 skill 包含六支 Python 腳本、SKILL.md 整合檔與範本對應說明，US$12 一次性，含退款保證。需要 Windows 與桌面版 Word。</p>
+  <a class="cta" href="https://www.agensi.io/skills/thesis-template-apply-template-edition-v2">Thesis Template Apply — AI Word Formatting Skill</a>
+  <p class="note">購買後把 agent 連到同一個 Agensi 帳號，請它使用這個 skill 即可。</p>
+</div>
+
+<h2>常見問題</h2>
+<details><summary>論文套版是什麼？</summary><p>把已經寫好的論文內容套進學校規定的 Word 範本，讓字型、行距、邊界、封面、頁碼與標號都由範本決定，而不是另外重排一份文件。</p></details>
+<details><summary>可以直接叫 AI 幫我改格式嗎？</summary><p>Word 的目錄與圖表編號是欄位不是純文字。貼上的結果在更新功能變數前看起來都對，按下去就垮。這個 skill 寫入的是欄位本身，並在存檔後驗證數量。</p></details>
+<details><summary>需要什麼環境？</summary><p>Windows 10/11、桌面版 Word，以及 Python 3.10 以上的 python-docx、lxml、pywin32。macOS 與 Linux 不支援自動更新欄位。</p></details>
+<details><summary>我的學校範本可以直接用嗎？</summary><p>範本需要九個 token。示範範本已經有；其他範本第一次要換九個字串，約五分鐘。沒有 token 時正文與目錄仍會重建，但封面不會自動填。</p></details>
+<details><summary>圖表和 SmartArt 會保留嗎？</summary><p>一般文字、圖片與基本表格可以處理；SmartArt、OLE 物件與連動 Excel 圖表無法搬移。</p></details>
+<details><summary>會幫我改寫內容嗎？</summary><p>不會。只排版既有內容，不補寫章節、不改寫摘要，也不判斷內容正確性。</p></details>
+
+<h2>相關頁面</h2>
+<p><a href="https://www.agensi.io/creators/frica-chai">Frica Chai 的 Agensi 創作者頁</a>｜<a href="https://www.youtube.com/watch?v=OcgyAPZ1i8A">論文套版示範影片</a></p>
+</main>
+<footer>
+  <span>Frica Chai｜大學教師、研究者</span>
+  <span>最後更新：2026-12-08</span>
+</footer>
+</div>
+</body>
+</html>
