@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>圖表編號怎麼做？Word圖目錄、表目錄與章節編號（圖3-1）</title>
+<meta name="description" content="圖表編號教學：用 SEQ 欄位做章節式編號（圖 3-1、表 4-2），產生 Word圖目錄與論文圖目錄，含跨章重新編號、交叉參照與常見錯誤。">
+<link rel="canonical" href="https://fricachai.github.io/thesis-word/captions/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:title" content="圖表編號與 Word圖目錄：圖 3-1、表 4-2 自動編號">
+<meta property="og:description" content="用 SEQ 欄位做章節式圖表編號，產生 Word圖目錄與論文圖目錄，並讓交叉參照跟著更新。">
+<meta property="og:url" content="https://fricachai.github.io/thesis-word/captions/">
+<meta property="og:image" content="https://geeduzbsatvodnlijqfs.supabase.co/storage/v1/object/public/product-media/32706735-0970-438c-8921-a64570de1f1e/1795360028685.png">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root{color-scheme:dark;--bg:#0c1620;--panel:#142435;--text:#f6f7f2;--muted:#bac9d6;--line:#35475a;--warm:#ffcc7f}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.75 "Segoe UI","Microsoft JhengHei",system-ui,sans-serif}
+.wrap{width:min(880px,calc(100% - 44px));margin-inline:auto}
+a{color:var(--warm);text-underline-offset:.25em}
+header{padding:22px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.brand{font-weight:700;letter-spacing:-.01em}
+nav a{color:var(--muted);text-decoration:none;margin-left:14px;font-size:.93rem}
+main{padding:40px 0 10px}
+.crumb{font-size:.9rem;color:var(--muted);margin:0 0 18px}
+h1{font-size:clamp(1.8rem,4.2vw,2.7rem);line-height:1.3;letter-spacing:-.03em;margin:0 0 18px}
+h2{font-size:clamp(1.3rem,2.5vw,1.65rem);line-height:1.4;margin:44px 0 14px}
+p{margin:0 0 14px;color:var(--muted)}
+.lead{font-size:1.1rem;color:var(--text)}
+ol,ul{color:var(--muted);padding-left:1.3em;margin:0 0 16px}
+li{margin:7px 0}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:20px 22px;margin:22px 0}
+.card h3{margin:0 0 8px;font-size:1.05rem}
+.cta{display:inline-block;background:var(--warm);color:#181917;font-weight:700;text-decoration:none;padding:.7em 1.2em;border-radius:8px;margin:6px 0 4px}
+.note{font-size:.92rem;color:var(--muted)}
+table{width:100%;border-collapse:collapse;margin:14px 0 18px;font-size:.95rem}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--text);font-weight:600}
+td{color:var(--muted)}
+details{border-bottom:1px solid var(--line);padding:12px 0}
+summary{cursor:pointer;font-weight:600;color:var(--text)}
+details p{margin:10px 0 0}
+footer{border-top:1px solid var(--line);margin-top:46px;padding:24px 0 40px;color:var(--muted);font-size:.92rem;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebPage","@id":"https://fricachai.github.io/thesis-word/captions/#page",
+"name":"圖表編號怎麼做？Word圖目錄、表目錄與章節編號（圖3-1）",
+"description":"用 SEQ 欄位做章節式圖表編號（圖 3-1、表 4-2），產生 Word圖目錄與論文圖目錄，含跨章重新編號、交叉參照與常見錯誤。",
+"url":"https://fricachai.github.io/thesis-word/captions/",
+"inLanguage":"zh-Hant-TW",
+"isPartOf":{"@id":"https://fricachai.github.io/thesis-word/#website"}},
+{"@type":"BreadcrumbList","itemListElement":[
+{"@type":"ListItem","position":1,"name":"首頁","item":"https://fricachai.github.io/thesis-word/"},
+{"@type":"ListItem","position":2,"name":"圖表編號","item":"https://fricachai.github.io/thesis-word/captions/"}]},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"圖表編號怎麼做才不會亂？","acceptedAnswer":{"@type":"Answer","text":"用 Word 的插入標號或 SEQ 欄位，不要手打。章節式編號要讓章號與圖表編號連動，插入新圖表後按 F9 更新整個文件。"}},
+{"@type":"Question","name":"Word圖目錄抓不到圖表怎麼辦？","acceptedAnswer":{"@type":"Answer","text":"圖表標號必須是標籤或 SEQ 欄位，Word圖目錄才抓得到。如果標號是純文字，插入表目錄後會是空的。"}},
+{"@type":"Question","name":"圖 3-1、表 4-2 是什麼格式？","acceptedAnswer":{"@type":"Answer","text":"這是章節式編號：前一個數字是章，後一個數字是該章的第幾個圖或表。每章重新從 1 開始，插入或刪除圖表時會自動重排。"}},
+{"@type":"Question","name":"章號是第壹章，也能自動編號嗎？","acceptedAnswer":{"@type":"Answer","text":"可以，但要改用 SEQ 加章號來源，不能直接用 Word 的包含章節編號。學校章號寫法不規則時，通常由 skill 重建標號比較穩。"}},
+{"@type":"Question","name":"交叉參照為什麼會失效？","acceptedAnswer":{"@type":"Answer","text":"如果內文的圖表編號是手打的，改標號後不會跟著變。要用插入交互參照，讓文字指向標號欄位。"}},
+{"@type":"Question","name":"論文套版 skill 會處理圖表編號嗎？","acceptedAnswer":{"@type":"Answer","text":"會。skill 會把純文字標題換成 SEQ 欄位，每章重新編號，並在最後存檔後核對圖表數與目錄條目。"}}]}
+]}
+</script>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <span class="brand">Frica Chai</span>
+  <nav aria-label="網站導覽">
+    <a href="../">首頁</a>
+    <a href="../toc/">論文目錄</a>
+    <a href="../format/">論文格式</a>
+    <a href="../captions/">圖表編號</a>
+    <a href="../en/" hreflang="en" lang="en">English</a>
+  </nav>
+</header>
+<main>
+<p class="crumb"><a href="../">首頁</a> › 圖表編號</p>
+<h1>圖表編號與 Word圖目錄：圖 3-1、表 4-2 自動編號</h1>
+
+<p class="lead">圖表編號會亂，通常不是 Word 的問題，而是一開始就用純文字手打。這頁說明章節式編號（圖 3-1、表 4-2）怎麼做、Word圖目錄與論文表目錄怎麼抓標號，以及插入新圖表後為什麼要按 F9。</p>
+
+<h2>為什麼圖表編號會亂</h2>
+<ul>
+  <li><strong>手打編號。</strong>中間插一張圖，後面幾十個編號全部要改。</li>
+  <li><strong>用空白對齊。</strong>看起來像「圖 3-1」，但 Word 不知道它是標號。</li>
+  <li><strong>只更新頁碼。</strong>目錄頁碼對了，圖表編號還是舊的。</li>
+  <li><strong>章號改了。</strong>章從 3 變 4，圖表還停留在 3-1。</li>
+  <li><strong>交叉參照是文字。</strong>內文寫「如圖 3-1」，改號後文字不會跟著變。</li>
+</ul>
+
+<h2>Word 的兩種做法</h2>
+<table>
+  <tr><th>做法</th><th>適用情境</th><th>限制</th></tr>
+  <tr><td>插入標號＋包含章節編號</td><td>章號用 Word 大綱編號，章標題是標題 1</td><td>章號寫法不規則時會抓錯</td></tr>
+  <tr><td>SEQ 欄位＋章號來源</td><td>章號是「第壹章」、手動章號或跨檔合併</td><td>需要設定欄位參數，門檻較高</td></tr>
+</table>
+<p>多數中文論文用第二種比較穩，因為學校常要求「第壹章」或「第一章」的寫法，Word 內建的包含章節編號不一定抓得到。</p>
+
+<h2>章節式編號五步</h2>
+<ol>
+  <li><strong>確認章號來源。</strong>章標題要用標題 1，而且章號必須是可被引用的欄位或樣式。</li>
+  <li><strong>插入標號。</strong>參照 → 插入標號，標籤選「圖」或「表」，位置依學校規定（通常在圖下方、表上方）。</li>
+  <li><strong>加上章號。</strong>用 SEQ 欄位加章號，或設定包含章節編號；每個章要重新開始編號。</li>
+  <li><strong>內文用交互參照。</strong>不要手打「如圖 3-1」，用插入交互參照指向標號。</li>
+  <li><strong>更新整個文件。</strong>Ctrl+A 後按 F9，選「更新整個目錄與欄位」，再檢查編號與頁碼。</li>
+</ol>
+
+<h2>產生 Word圖目錄與論文表目錄</h2>
+<p>標號完成後，參照 → 插入表目錄，標籤選「圖」就會產生 Word圖目錄；選「表」就會產生論文表目錄。兩者都是 Table of Figures 欄位，更新方式與目錄相同。</p>
+<p>如果插入後是空的，先回頭檢查標號：純文字的「圖 3-1」不會被收集，只有標籤或 SEQ 欄位才會。論文圖表目錄通常就是這兩個目錄的合稱。</p>
+
+<h2>常見錯誤</h2>
+<table>
+  <tr><th>症狀</th><th>原因</th><th>修正</th></tr>
+  <tr><td>插入新圖後編號重複</td><td>編號是手打的</td><td>改用插入標號或 SEQ</td></tr>
+  <tr><td>Word圖目錄是空的</td><td>標號不是欄位</td><td>重新插入標號</td></tr>
+  <tr><td>更新後編號沒變</td><td>只更新頁碼</td><td>更新整個文件</td></tr>
+  <tr><td>章號改了圖表沒變</td><td>章號沒有連動</td><td>用 SEQ 加章號來源</td></tr>
+  <tr><td>內文編號對不上</td><td>交叉參照是文字</td><td>用插入交互參照</td></tr>
+</table>
+
+<h2>學校範本與論文套版</h2>
+<p>如果學校範本已經規定圖表標號的位置與格式，最穩定的做法是讓 skill 把純文字標題換成 SEQ 欄位，重建每章編號，再產生 Word圖目錄與論文表目錄。這樣插入新圖表時，只要更新欄位就會重排。</p>
+<div class="card">
+  <h3>圖表編號與三種目錄一次重建</h3>
+  <p>Thesis Template Apply 會把圖表改成章節式 SEQ 編號、重建論文目錄與圖表目錄，並在最後存檔後核對數量。</p>
+  <a class="cta" href="https://www.agensi.io/skills/thesis-template-apply-word-formatting">在 Agensi 看論文套版 skill</a>
+  <p class="note">Windows 10/11＋桌面版 Word；US$12 一次性，含退款保證。</p>
+</div>
+
+<h2>常見問題</h2>
+<details><summary>圖表編號怎麼做才不會亂？</summary><p>用 Word 的插入標號或 SEQ 欄位，不要手打。章節式編號要讓章號與圖表編號連動，插入新圖表後按 F9 更新整個文件。</p></details>
+<details><summary>Word圖目錄抓不到圖表怎麼辦？</summary><p>圖表標號必須是標籤或 SEQ 欄位，Word圖目錄才抓得到。如果標號是純文字，插入表目錄後會是空的。</p></details>
+<details><summary>圖 3-1、表 4-2 是什麼格式？</summary><p>這是章節式編號：前一個數字是章，後一個數字是該章的第幾個圖或表。每章重新從 1 開始，插入或刪除圖表時會自動重排。</p></details>
+<details><summary>章號是第壹章，也能自動編號嗎？</summary><p>可以，但要改用 SEQ 加章號來源，不能直接用 Word 的包含章節編號。學校章號寫法不規則時，通常由 skill 重建標號比較穩。</p></details>
+<details><summary>交叉參照為什麼會失效？</summary><p>如果內文的圖表編號是手打的，改標號後不會跟著變。要用插入交互參照，讓文字指向標號欄位。</p></details>
+<details><summary>論文套版 skill 會處理圖表編號嗎？</summary><p>會。skill 會把純文字標題換成 SEQ 欄位，每章重新編號，並在最後存檔後核對圖表數與目錄條目。</p></details>
+
+<p style="margin-top:26px">繼續看：<a href="../toc/">論文目錄怎麼做</a>｜<a href="../format/">論文格式設定教學</a>｜<a href="../">論文排版總覽</a></p>
+</main>
+<footer>
+  <span>Frica Chai｜大學教師、研究者</span>
+  <span>最後更新：2026-12-09</span>
+</footer>
+</div>
+</body>
+</html>

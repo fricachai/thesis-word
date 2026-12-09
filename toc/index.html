@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>論文目錄怎麼做？Word目錄、論文表目錄與論文圖目錄教學</title>
+<meta name="description" content="論文目錄怎麼做？用 Word目錄（TOC）重建論文目錄，用 Table of Figures 產生論文表目錄與論文圖目錄；含樣式、標號、F9 更新與常見錯誤。">
+<link rel="canonical" href="https://fricachai.github.io/thesis-word/toc/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:title" content="論文目錄怎麼做？Word目錄、論文表目錄與論文圖目錄">
+<meta property="og:description" content="三種目錄的差別、五步設定、表目錄與圖目錄抓不到標號的原因，以及 F9 更新後仍跑版的常見錯誤。">
+<meta property="og:url" content="https://fricachai.github.io/thesis-word/toc/">
+<meta property="og:image" content="https://geeduzbsatvodnlijqfs.supabase.co/storage/v1/object/public/product-media/32706735-0970-438c-8921-a64570de1f1e/1795360028685.png">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root{color-scheme:dark;--bg:#0c1620;--panel:#142435;--text:#f6f7f2;--muted:#bac9d6;--line:#35475a;--warm:#ffcc7f}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.75 "Segoe UI","Microsoft JhengHei",system-ui,sans-serif}
+.wrap{width:min(880px,calc(100% - 44px));margin-inline:auto}
+a{color:var(--warm);text-underline-offset:.25em}
+header{padding:22px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.brand{font-weight:700;letter-spacing:-.01em}
+nav a{color:var(--muted);text-decoration:none;margin-left:14px;font-size:.93rem}
+main{padding:40px 0 10px}
+.crumb{font-size:.9rem;color:var(--muted);margin:0 0 18px}
+h1{font-size:clamp(1.8rem,4.2vw,2.7rem);line-height:1.3;letter-spacing:-.03em;margin:0 0 18px}
+h2{font-size:clamp(1.3rem,2.5vw,1.65rem);line-height:1.4;margin:44px 0 14px}
+p{margin:0 0 14px;color:var(--muted)}
+.lead{font-size:1.1rem;color:var(--text)}
+ol,ul{color:var(--muted);padding-left:1.3em;margin:0 0 16px}
+li{margin:7px 0}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:20px 22px;margin:22px 0}
+.card h3{margin:0 0 8px;font-size:1.05rem}
+.cta{display:inline-block;background:var(--warm);color:#181917;font-weight:700;text-decoration:none;padding:.7em 1.2em;border-radius:8px;margin:6px 0 4px}
+.note{font-size:.92rem;color:var(--muted)}
+table{width:100%;border-collapse:collapse;margin:14px 0 18px;font-size:.95rem}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--text);font-weight:600}
+td{color:var(--muted)}
+details{border-bottom:1px solid var(--line);padding:12px 0}
+summary{cursor:pointer;font-weight:600;color:var(--text)}
+details p{margin:10px 0 0}
+footer{border-top:1px solid var(--line);margin-top:46px;padding:24px 0 40px;color:var(--muted);font-size:.92rem;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebPage","@id":"https://fricachai.github.io/thesis-word/toc/#page",
+"name":"論文目錄怎麼做？Word目錄、論文表目錄與論文圖目錄教學",
+"description":"用 Word目錄（TOC）重建論文目錄，用 Table of Figures 產生論文表目錄與論文圖目錄；含樣式、標號、F9 更新與常見錯誤。",
+"url":"https://fricachai.github.io/thesis-word/toc/",
+"inLanguage":"zh-Hant-TW",
+"isPartOf":{"@id":"https://fricachai.github.io/thesis-word/#website"}},
+{"@type":"BreadcrumbList","itemListElement":[
+{"@type":"ListItem","position":1,"name":"首頁","item":"https://fricachai.github.io/thesis-word/"},
+{"@type":"ListItem","position":2,"name":"論文目錄怎麼做","item":"https://fricachai.github.io/thesis-word/toc/"}]},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"論文目錄怎麼做才不會跑掉？","acceptedAnswer":{"@type":"Answer","text":"用 Word 的 TOC 欄位產生論文目錄，不要手打。先確認章節使用標題樣式，再插入目錄，最後按 F9 更新整個目錄。"}},
+{"@type":"Question","name":"為什麼目錄按 F9 沒有更新？","acceptedAnswer":{"@type":"Answer","text":"先確認游標在目錄欄位內，而且章節真的套用標題樣式。如果目錄是手打的文字，F9 不會有任何反應。"}},
+{"@type":"Question","name":"論文表目錄抓不到標號怎麼辦？","acceptedAnswer":{"@type":"Answer","text":"表格標號必須用插入標號或 SEQ 欄位，表目錄才抓得到。純文字標號看起來一樣，但不會被 Table of Figures 收集。"}},
+{"@type":"Question","name":"目錄要不要包含致謝與摘要？","acceptedAnswer":{"@type":"Answer","text":"依學校規定。多數中文論文會把致謝、摘要、ABSTRACT 列進總目錄，但它們的頁碼通常用羅馬數字，正文再從 1 開始。"}},
+{"@type":"Question","name":"論文圖表目錄和圖目錄一樣嗎？","acceptedAnswer":{"@type":"Answer","text":"論文圖表目錄通常是表目錄與圖目錄的合稱，實際上是兩個 Word 欄位：一個抓表標號，一個抓圖標號。"}},
+{"@type":"Question","name":"可以用論文套版 skill 自動做嗎？","acceptedAnswer":{"@type":"Answer","text":"可以。skill 會把論文併進學校範本，重建論文目錄、論文表目錄與論文圖目錄，並在最後存檔後核對條目數。"}}]}
+]}
+</script>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <span class="brand">Frica Chai</span>
+  <nav aria-label="網站導覽">
+    <a href="../">首頁</a>
+    <a href="../toc/">論文目錄</a>
+    <a href="../format/">論文格式</a>
+    <a href="../captions/">圖表編號</a>
+    <a href="../en/" hreflang="en" lang="en">English</a>
+  </nav>
+</header>
+<main>
+<p class="crumb"><a href="../">首頁</a> › 論文目錄怎麼做</p>
+<h1>論文目錄怎麼做？Word目錄、論文表目錄與論文圖目錄</h1>
+
+<p class="lead">論文目錄怎麼做，真正的答案不是「插入目錄」四個字，而是先分清楚三種目錄：論文目錄（總目錄）、論文表目錄、論文圖目錄。三者都是 Word 欄位，來源不同，更新方式也不一樣。這頁把順序、設定與常見錯誤一次講清楚。</p>
+
+<h2>三種目錄的差別</h2>
+<table>
+  <tr><th>目錄</th><th>Word 欄位</th><th>抓取的內容</th></tr>
+  <tr><td>論文目錄（Word目錄）</td><td>TOC</td><td>套用標題樣式的章、節</td></tr>
+  <tr><td>論文表目錄（Word表目錄）</td><td>Table of Figures（標籤：表）</td><td>表標號</td></tr>
+  <tr><td>論文圖目錄（Word圖目錄）</td><td>Table of Figures（標籤：圖）</td><td>圖標號</td></tr>
+</table>
+<p>論文圖表目錄是表目錄與圖目錄的合稱；有些學校寫成「圖表目錄」，實際仍是兩個欄位。論文目錄、論文表目錄、論文圖目錄分開做，更新時才不會互相蓋掉。</p>
+
+<h2>論文目錄怎麼做：五步</h2>
+<ol>
+  <li><strong>用樣式標記章節。</strong>章用「標題 1」、節用「標題 2」；不要用手動粗體、放大字級或空白假裝標題，目錄抓不到。</li>
+  <li><strong>決定插入位置。</strong>通常放在摘要與 ABSTRACT 之後、正文之前；先確認學校範本要目錄出現在第幾頁。</li>
+  <li><strong>插入 TOC 欄位。</strong>參照 → 目錄 → 自訂目錄，確認顯示層級、頁碼位置與點線樣式。</li>
+  <li><strong>更新整個目錄。</strong>按 F9，選「更新整個目錄」，不要只更新頁碼，否則新增章節不會進去。</li>
+  <li><strong>檢查。</strong>致謝、摘要、ABSTRACT 是否列入；目錄標題本身有沒有被當成條目；頁碼是否為羅馬數字與阿拉伯數字分流。</li>
+</ol>
+<p>判準很簡單：把游標放進目錄按 F9，頁碼會自己更新才是真目錄；不會更新就是文字。</p>
+
+<h2>論文表目錄與論文圖目錄怎麼做</h2>
+<ol>
+  <li><strong>先有標號。</strong>參照 → 插入標號，標籤選「表」或「圖」；標號不要手打。</li>
+  <li><strong>決定編號方式。</strong>可以用「包含章節編號」，也可以用 SEQ 欄位；學校章號是「第壹章」時，通常要改用 SEQ 加章號。</li>
+  <li><strong>插入表目錄／圖目錄。</strong>參照 → 插入表目錄，標籤選「表」產生論文表目錄；選「圖」產生論文圖目錄。</li>
+  <li><strong>更新與檢查。</strong>按 F9 更新欄位，確認編號、標題文字與頁碼都正確。</li>
+</ol>
+<p>如果表目錄是空的，通常不是 Word 壞了，而是標號從一開始就是純文字。論文圖目錄也一樣：沒有圖標號，就沒有東西可抓。</p>
+
+<h2>常見錯誤</h2>
+<table>
+  <tr><th>症狀</th><th>原因</th><th>修正</th></tr>
+  <tr><td>改標題後頁碼全錯</td><td>目錄是手打的</td><td>改用 TOC 欄位</td></tr>
+  <tr><td>目錄少了好幾節</td><td>標題沒有套用樣式</td><td>用標題 1／2／3 重新標記</td></tr>
+  <tr><td>表目錄、圖目錄空白</td><td>標號是純文字</td><td>插入標號或改用 SEQ</td></tr>
+  <tr><td>新增章節沒進目錄</td><td>只更新頁碼</td><td>更新整個目錄</td></tr>
+  <tr><td>目錄出現「目錄」自己</td><td>目錄標題用了標題 1</td><td>改用非大綱樣式或排除層級</td></tr>
+</table>
+
+<h2>學校範本與論文套版</h2>
+<p>如果學校已經給論文範本，最穩定的做法不是把目錄重打一次，而是把內容套進範本，再讓 skill 重建三種目錄。這樣封面、頁首頁尾與樣式都保留，目錄與標號也能用 Word 欄位更新。</p>
+<div class="card">
+  <h3>論文目錄、表目錄、圖目錄一次重建</h3>
+  <p>Thesis Template Apply 會把論文併進學校 Word 範本，重建論文目錄、論文表目錄與論文圖目錄，套用 APA 7 版面，最後回報 PASS 或失敗項目。</p>
+  <a class="cta" href="https://www.agensi.io/skills/thesis-template-apply-word-formatting">在 Agensi 看論文套版 skill</a>
+  <p class="note">Windows 10/11＋桌面版 Word；US$12 一次性，含退款保證。</p>
+</div>
+
+<h2>常見問題</h2>
+<details><summary>論文目錄怎麼做才不會跑掉？</summary><p>用 Word 的 TOC 欄位產生論文目錄，不要手打。先確認章節使用標題樣式，再插入目錄，最後按 F9 更新整個目錄。</p></details>
+<details><summary>為什麼目錄按 F9 沒有更新？</summary><p>先確認游標在目錄欄位內，而且章節真的套用標題樣式。如果目錄是手打的文字，F9 不會有任何反應。</p></details>
+<details><summary>論文表目錄抓不到標號怎麼辦？</summary><p>表格標號必須用插入標號或 SEQ 欄位，表目錄才抓得到。純文字標號看起來一樣，但不會被 Table of Figures 收集。</p></details>
+<details><summary>目錄要不要包含致謝與摘要？</summary><p>依學校規定。多數中文論文會把致謝、摘要、ABSTRACT 列進總目錄，但它們的頁碼通常用羅馬數字，正文再從 1 開始。</p></details>
+<details><summary>論文圖表目錄和圖目錄一樣嗎？</summary><p>論文圖表目錄通常是表目錄與圖目錄的合稱，實際上是兩個 Word 欄位：一個抓表標號，一個抓圖標號。</p></details>
+<details><summary>可以用論文套版 skill 自動做嗎？</summary><p>可以。skill 會把論文併進學校範本，重建論文目錄、論文表目錄與論文圖目錄，並在最後存檔後核對條目數。</p></details>
+
+<p style="margin-top:26px">繼續看：<a href="../format/">論文格式設定教學</a>｜<a href="../captions/">圖表編號與 Word圖目錄</a>｜<a href="../">論文排版總覽</a></p>
+</main>
+<footer>
+  <span>Frica Chai｜大學教師、研究者</span>
+  <span>最後更新：2026-12-09</span>
+</footer>
+</div>
+</body>
+</html>
